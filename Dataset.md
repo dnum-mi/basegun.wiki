@@ -1,13 +1,40 @@
-In order to have a dataset of images to train the Deep Learning model on, we have collected images over the internet.
+Currently we only have **one dataset** for Basegun project.
+It is made of **images**, for **classification task**.
 
 # Origin of images
 These images come mostly from second-hand gun selling websites, but a few of them were manually collected over websites like Google Images.
 For privacy reasons we cannot disclose the details of their origin and method of collection, for more information please contact datalab@interieur.gouv.fr or ask access to [this repo](https://github.com/datalab-mi/Basegun-lab/tree/main/dataset).
 
+# Quality verification
+## Labelling
+Most images have gone through the labellisation interface of Dataiku. Labellers were members of the Ministry of the Interior with varied knowledge levels in firearms identification. Therefore the labelling task could not require too much expert knowledge.
+Since gun websites already categorize their images, when scraping images we automatically reassigned them to the most appropriate folder among the classes we arbitrarily decided to use.
+For each of these classes, we decided to ask labellers to put in one of 2 categories : "valid image" or "invalid image". A valid image must contain the entire firearm in the image frame, the firearm should be complete (no missing parts), finally there should be only one firearm per image. Any other image is invalid. If a labeller has a good knowledge of firearms and they deem that the image they are labelling is misplaced in the current folder, they can mark it as invalid.
+
+## Automatic reassignment
+In the first versions of the dataset we have for sure a few images which are assigned in the wrong class. Therefore, once we have a correct first version of classifier model, we will run it on the dataset to try to detect firearms which were put in the wrong category.
+
+# Dataset organisation
+The dataset main folder has 2 subfolders:
+* train: images reserved for the training of ML model, which will teach it how to improve its predictions
+* val: images reserved for evaluating the quality of ML model during and after the training.
+
+We choose from the beginning to separate the train/validation subsets for the following reasons:
+* we can manually check the correct distribution of firearm images in validation, for example that in the “other gun” category there are not only Derringers
+* Pytorch (the Python ML framework we use for training Basegun models) basically expects the Dataset to be organized like this
+* if train/val datasets are fixed (and not created randomly) we are sure 2 training with the same parameters will be done in the exact same conditions.
+
+Then, for each train/val folder, we have one subfolder for each class we have decided to use for the classification task. For instance, in dataset v0 each train/val folder has 10 subfolders.
+
 # Dataset versions
+
+A copy of each of these versions have been stored in 2 places:
+* a private OVH data storage container "basegun"
+* the Ministry of Interior NAS of DNUM direction.
 
 ## v0
 * 10 classes
+* no exact duplicates (verified with image hash)
 * no artificially created image
 * limiting the number of images to max 5000/class
 * separation train/val : 80/20
