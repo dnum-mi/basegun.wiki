@@ -7,5 +7,5 @@ This application is based on **image recognition**.
 This product has gone through the following steps:
 * Defining the scope of the product and user needs
 * Building a [[Dataset]] of gun images
-* Train a AI algorithm on the Dataset
+* [[Train]] an AI algorithm on the Dataset
 * User validation
