@@ -33,7 +33,7 @@ A copy of each of these versions have been stored in 2 places:
 * the Ministry of Interior NAS of DNUM direction.
 
 ## v0
-* 10 classes
+* [[10 classes|The 10 firearm typologies in Basegun]]
 * no exact duplicates (verified with image hash)
 * no artificially created image
 * limiting the number of images to max 5000/class
