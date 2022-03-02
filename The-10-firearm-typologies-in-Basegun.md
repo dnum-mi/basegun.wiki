@@ -39,15 +39,15 @@ Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not
 # Pump-action ("epaule a pompe")
 Long gun (rifle or carbine) displaying a pump mechanism.
 
-# Percussion/flint shoulder
+# Percussion/flint long gun ("epaule a percussion silex")
 Long gun (rifle or carbine) displaying a flint hammer, a percussion hammer, a pin hammer or a spinning wheel.
 
 # Lever-action ("epaule a levier de sous-garde")
 Long gun (rifle or carbine) displaying a trigger lever mechanism. Single-shot rifles with lever action are also included in this typology.
 
-# Other gun
+# Other pistol ("autre pistolet")
 Any handgun that does not fit into the revolver, modern semi-auto pistol, or percussion/flint pistol categories. Some examples: Thompson contender, derringer, rocket launcher
 
 
-# Other shoulder
-Any long gun that does not fit into the other shoulder types. Some examples: machine guns, semi-automatic rifles, ...
+# Other shoulder ("autre epaule")
+Any long gun that does not fit into the other long gun types. Some examples: machine guns, semi-automatic rifles, ...
