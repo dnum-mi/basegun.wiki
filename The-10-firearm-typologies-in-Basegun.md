@@ -1,0 +1,43 @@
+This document explains in detail what are the 10 typologies of firarms chosen for the classification of the Basegun project. It is intended for weapons experts to remove any ambiguity about whether a firearm belongs to a typology.
+
+# Introduction
+
+The scope of this classification is to be able to assign a typology to any firearm that can be fired by a standing human being. This does not include ammunition, all weapons ranging from French A2-2° to A2-18° classifications such as rocket launchers, tanks, missiles, fighter planes, etc.
+These 10 typologies have **no legal reality. They do not come from conventions in the world of armaments or hunting**. They were chosen arbitrarily by the Basegun team in order to carry out the project in the most direct way. 
+They are based above all on visual elements on the external appearance of the weapon which allow a non-expert person to distinguish them. These 10 typologies should also make it possible to narrow down the possibilities to ultimately know the legal category of the weapon, and if possible to know how to secure it.
+These 10 typologies being purely visual, the identification of dummy or neutralized weapons is deliberately not taken into account.
+This document presents the 10 typologies in reverse alphabetical order to treat the simplest typologies first.
+
+# Revolver
+Handgun with a cylinder. Modern revolvers as well as older black powder revolvers fall into this typology.
+# Modern semi-automatic pistol ("pistolet semi-auto moderne")
+Handgun with a classic modern pistol look with stock loading (glock, sig sauer). Modern pistols that do not have this type of profile, for example stockless Skorpions, are in the "other pistol" typology.
+
+# Percussion / flintlock pistol ("pistolet a percussion silex")
+Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning wheel.
+For percussion or pin firearms we prefer examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
+![Credits NRA National Firearms Museum](https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg)
+
+
+# Bolt-action ("epaule a verrou")
+Long gun (rifle or rifle) displaying a bolt mechanism. Bolt-action single-shot rifles are also included in this typology.
+
+# One-shot ("epaule a un coup")
+Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not have one of the following topology mechanisms: bolt, pump, percussion/flint, lever. It can have one or more cannons. Also included in this category are centerfire exterior hammer weapons, although the design of the hammer is similar to the flintlock/percussion categories. Example below
+![Credits Musée d'Art et d'Industrie de St-Etienne](https://user-images.githubusercontent.com/24997639/156382998-c28e75c0-d634-4d11-95d9-bad04434a97c.jpg)
+
+# Pump-action ("epaule a pompe")
+Long gun (rifle or carbine) displaying a pump mechanism.
+
+# Percussion/flint shoulder
+Long gun (rifle or carbine) displaying a flint hammer, a percussion hammer, a pin hammer or a spinning wheel.
+
+# Lever-action ("epaule a levier de sous-garde")
+Long gun (rifle or carbine) displaying a trigger lever mechanism. Single-shot rifles with lever action are also included in this typology.
+
+# Other gun
+Any handgun that does not fit into the revolver, modern semi-auto pistol, or percussion/flint pistol categories. Some examples: Thompson contender, derringer, rocket launcher
+
+
+# Other shoulder
+Any long gun that does not fit into the other shoulder types. Some examples: machine guns, semi-automatic rifles, ...
