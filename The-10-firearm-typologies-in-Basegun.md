@@ -18,6 +18,8 @@ Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning whe
 For percussion or pin firearms we prefer examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" alt="Example for percussion firearm with hammer from under" width="400px">
+</p>
+<p>
     <em>Credits NRA National Firearms Museum</em>
 </p>
 
@@ -27,9 +29,10 @@ Long gun (rifle or rifle) displaying a bolt mechanism. Bolt-action single-shot r
 
 # One-shot ("epaule a un coup")
 Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not have one of the following topology mechanisms: bolt, pump, percussion/flint, lever. It can have one or more cannons. Also included in this category are centerfire exterior hammer weapons, although the design of the hammer is similar to the flintlock/percussion categories. Example below
-![Credits Musée d'Art et d'Industrie de St-Etienne](https://user-images.githubusercontent.com/24997639/156382998-c28e75c0-d634-4d11-95d9-bad04434a97c.jpg)
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156382998-c28e75c0-d634-4d11-95d9-bad04434a97c.jpg" alt="Example of external hammer central percussion long gun" width="400px">
+</p>
+<p>
     <em>Credits Musée d'Art et d'Industrie de St-Etienne</em>
 </p>
 
