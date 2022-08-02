@@ -22,7 +22,7 @@ Handgun with a cylinder.
     <img src="https://user-images.githubusercontent.com/24997639/182386517-ee2b55e9-93e8-451f-b355-2198aa389044.jpg" width="400px">
 </p>
 <p>
-    <em>Example of cartridge revolver. Credits NRA Museum.</em>
+    <em>Example of cartridge revolver. Credits NRA National Firearms Museum</em>
 </p>
 
 > _[SPECIAL CASES]_ We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
@@ -31,7 +31,7 @@ Handgun with a cylinder.
     <img src="https://user-images.githubusercontent.com/24997639/182393894-8df9080f-6e18-44be-b737-7f28a4c74a75.jpg" width="400px">
 </p>
 <p>
-    <em>Example of black powder revolver. The chimneys are the holes on the back of the cylinder. Credits NRA Museum.</em>
+    <em>Example of black powder revolver. The chimneys are the holes on the back of the cylinder. Credits NRA National Firearms Museum</em>
 </p>
 
 # Modern semi-automatic pistol ("pistolet semi-auto moderne")
@@ -40,12 +40,31 @@ Handgun with a classic modern pistol look with stock loading (glock, sig sauer).
 # Percussion / flintlock pistol ("pistolet a percussion silex")
 Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning wheel.
 
-> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
 <p>
-    <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" alt="Example for percussion firearm with hammer from under" width="400px">
+    <img src="https://user-images.githubusercontent.com/24997639/182416954-131b911f-b3cc-414a-9de6-91bd46f7b4de.jpg" width="400px">
 </p>
 <p>
-    <em>Credits NRA National Firearms Museum</em>
+    <em>A spinning wheel pistol. Credits French Army Museum</em>
+</p>
+<p>
+    <img src="https://user-images.githubusercontent.com/24997639/182416250-2e6727e2-12a7-4e6e-839b-f5a7a1bc9533.jpg" width="400px">
+</p>
+<p>
+    <em>A spinning wheel pistol. Credits French Army Museum</em>
+</p>
+
+> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below or where the percussion mechanism is not well visible.
+<p>
+    <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" width="400px">
+</p>
+<p>
+    <em>A percussion pistol with hammer from under. Credits NaturaBuy</em>
+</p>
+<p>
+    <img src="https://user-images.githubusercontent.com/24997639/182416342-ca5878c2-c0c1-4941-a832-5e9f42f2e016.jpg" width="400px">
+</p>
+<p>
+    <em>A percussion pistol with hammer from under. Credits French Army Museum</em>
 </p>
 
 
@@ -88,7 +107,7 @@ Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not
 <img src="https://user-images.githubusercontent.com/24997639/182379794-15992459-3a95-41f3-8e1c-23229ed28786.JPG" width="400px">
 </p>
 <p>
-    <em>Example of classical single-shot carbine. Credits French Museam of Army</em>
+    <em>Example of classical single-shot carbine. Credits French Army Museum</em>
 </p>
 
 > _[SPECIAL CASES]_ This category should also include in the future centerfire exterior hammer weapons. Since the design of the hammer is similar to the flintlock/percussion categories we currently exclude them but this problem will be dealt with in the future [TODO]. Example below
