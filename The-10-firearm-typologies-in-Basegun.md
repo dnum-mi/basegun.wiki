@@ -10,6 +10,7 @@ This document presents the 10 typologies in reverse alphabetical order to treat 
 
 # Revolver
 Handgun with a cylinder. Modern revolvers as well as older black powder revolvers fall into this typology.
+
 # Modern semi-automatic pistol ("pistolet semi-auto moderne")
 Handgun with a classic modern pistol look with stock loading (glock, sig sauer). Modern pistols that do not have this type of profile, for example stockless Skorpions, are in the "other pistol" typology.
 
@@ -28,7 +29,22 @@ For percussion or pin firearms we prefer examples where there is a hammer on the
 Long gun (rifle or rifle) displaying a bolt mechanism. Bolt-action single-shot rifles are also included in this typology.
 
 # One-shot ("epaule a un coup")
-Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not have one of the following topology mechanisms: bolt, pump, percussion/flint, lever. It can have one or more cannons. Also included in this category are centerfire exterior hammer weapons, although the design of the hammer is similar to the flintlock/percussion categories. Example below
+Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not have one of the following topology mechanisms: bolt, pump, percussion/flint, lever. It can have one or more cannons.
+<p> 
+<img src="https://user-images.githubusercontent.com/24997639/182379373-5bc01364-26f3-4bcb-bce5-81d694b95eda.jpg" width="400px">
+</p>
+<p>
+    <em>Example of classical single-shot hunting rifle. Credits Naturabuy</em>
+</p>
+
+<p> 
+<img src="https://user-images.githubusercontent.com/24997639/182379794-15992459-3a95-41f3-8e1c-23229ed28786.JPG" width="400px">
+</p>
+<p>
+    <em>Example of classical single-shot carbine. Credits French Museam of Army</em>
+</p>
+
+This category should also include in the future centerfire exterior hammer weapons. Since the design of the hammer is similar to the flintlock/percussion categories we currently exclude them but this problem will be dealt with in the future. Example below
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156382998-c28e75c0-d634-4d11-95d9-bad04434a97c.jpg" alt="Example of external hammer central percussion long gun" width="400px">
 </p>
@@ -79,5 +95,5 @@ This typology is difficult to handle because there is a large variation of desig
 
 <img src="https://user-images.githubusercontent.com/24997639/182348425-bedaa432-1043-4919-aea9-abfd3293b2f0.png" width="400px" />
 <p>
-    <em>A vary rare example of barillet long gun. Credits littlegun.be</em>
+    <em>A vary rare example of cylinder long gun. Credits littlegun.be</em>
 </p>
