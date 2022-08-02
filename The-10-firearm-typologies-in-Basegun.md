@@ -20,9 +20,7 @@ Handgun with a cylinder.
 
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182386517-ee2b55e9-93e8-451f-b355-2198aa389044.jpg" width="400px">
-</p>
-<p>
-    <em>Example of cartridge revolver. Credits NRA National Firearms Museum</em>
+<em>Example of cartridge revolver. Credits NRA National Firearms Museum</em>
 </p>
 
 > _[SPECIAL CASES]_ We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
