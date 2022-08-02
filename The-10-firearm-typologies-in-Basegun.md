@@ -120,9 +120,8 @@ Sometimes the pump system is not very visible which makes it harder to distingui
 </p>
 
 
-# Percuss
+# Percussion/flint long gun ("epaule a percussion silex")
 
-ion/flint long gun ("epaule a percussion silex")
 Long gun (rifle or carbine) displaying a flint hammer, a percussion (/piston) hammer, a pin hammer or a spinning wheel.
 It is preferrable to have the right profile of the firearm to distinguish this category since the mechanism is often located on the right side.
 <p>
@@ -130,13 +129,14 @@ It is preferrable to have the right profile of the firearm to distinguish this c
 <p>
     <em>Exemple of percussion hammer long gun. Credits French Army Museum</em>
 </p>
+
 <p>
-<img src="https://user-images.githubusercontent.com/24997639/182393179-7346a5df-e8a1-4af4-8ec1-f048e2a37aaf.jpg" width="400px" /></p>
+<img src="https://user-images.githubusercontent.com/24997639/182393281-eaec44e1-8a51-46dd-b20a-d5030d29a3e1.JPG" width="400px" /></p>
 <p>
     <em>Exemple of flint long gun. Credits French Army Museum</em>
 </p>
 <p>
-<img src="https://user-images.githubusercontent.com/24997639/182393281-eaec44e1-8a51-46dd-b20a-d5030d29a3e1.JPG" width="400px" /></p>
+<img src="https://user-images.githubusercontent.com/24997639/182393179-7346a5df-e8a1-4af4-8ec1-f048e2a37aaf.jpg" width="400px" /></p>
 <p>
     <em>Exemple of arabic style flint long gun. Credits French Army Museum</em>
 </p>
