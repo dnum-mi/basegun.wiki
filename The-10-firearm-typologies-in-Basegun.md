@@ -18,14 +18,15 @@ This document presents the 10 typologies in reverse alphabetical order to presen
 # Revolver
 Handgun with a cylinder.
 
-> _SPECIAL CASES_
-> We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182386517-ee2b55e9-93e8-451f-b355-2198aa389044.jpg" width="400px">
 </p>
 <p>
     <em>Example of cartridge revolver. Credits NRA Museum.</em>
 </p>
+
+> _[ SPECIAL CASES ]_ We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
+
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182393894-8df9080f-6e18-44be-b737-7f28a4c74a75.jpg" width="400px">
 </p>
