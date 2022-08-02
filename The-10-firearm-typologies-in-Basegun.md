@@ -40,7 +40,7 @@ Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not
 Long gun (rifle or carbine) displaying a pump mechanism.
 We currently only handle pump-action long guns which have a design similar to hunting rifles.
 The pump-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
-![image](https://user-images.githubusercontent.com/24997639/182346960-6400c670-43dc-4fed-b578-06e4f50066dc.png)
+<img src="https://user-images.githubusercontent.com/24997639/182346960-6400c670-43dc-4fed-b578-06e4f50066dc.png" width="400px" />
 <p>
     <em>Exemple of military-looking pump-action rifle "Troy". Credits The Hunting Gear Guy</em>
 </p>
@@ -61,22 +61,22 @@ Any long gun that does not fit into the other long gun typologies, mostly semi-a
 This typology is difficult to handle because there is a large variation of designs of such guns.
 
 3 examples of other shoulder:
-![image](https://user-images.githubusercontent.com/24997639/182349419-ea6d97ba-9714-4cdb-aea9-a23afea3fbd8.png)
+<img src="https://user-images.githubusercontent.com/24997639/182349419-ea6d97ba-9714-4cdb-aea9-a23afea3fbd8.png" width="400px" />
 <p>
     <em>A typical hunting sem-auto carbine. Credits chassepassion.net</em>
 </p>
 
-![image](https://user-images.githubusercontent.com/24997639/182350098-1653bfde-01a2-4eeb-b392-8b519516ef10.png)
+<img src="https://user-images.githubusercontent.com/24997639/182350098-1653bfde-01a2-4eeb-b392-8b519516ef10.png" width="400px" />
 <p>
     <em>Military aspect semi-auto or auto rifle.</em>
 </p>
 
-![image](https://user-images.githubusercontent.com/24997639/182349676-52ebde60-7bc6-4b1c-90b8-c072cadf2a4e.png)
+<img src="https://user-images.githubusercontent.com/24997639/182349676-52ebde60-7bc6-4b1c-90b8-c072cadf2a4e.png" width="400px" />
 <p>
     <em>Automatic pistol which can be shouldered.</em>
 </p>
 
-![image](https://user-images.githubusercontent.com/24997639/182348425-bedaa432-1043-4919-aea9-abfd3293b2f0.png)
+<img src="https://user-images.githubusercontent.com/24997639/182348425-bedaa432-1043-4919-aea9-abfd3293b2f0.png" width="400px" />
 <p>
     <em>A vary rare example of barillet long gun. Credits littlegun.be</em>
 </p>
