@@ -40,7 +40,8 @@ Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not
 Long gun (rifle or carbine) displaying a pump mechanism.
 We currently only handle pump-action long guns which have a design similar to hunting rifles.
 The pump-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
-<img src="https://user-images.githubusercontent.com/24997639/182346960-6400c670-43dc-4fed-b578-06e4f50066dc.png" width="400px" />
+<p>
+<img src="https://user-images.githubusercontent.com/24997639/182346960-6400c670-43dc-4fed-b578-06e4f50066dc.png" width="400px" /></p>
 <p>
     <em>Exemple of military-looking pump-action rifle "Troy". Credits The Hunting Gear Guy</em>
 </p>
@@ -61,7 +62,7 @@ Any long gun that does not fit into the other long gun typologies, mostly semi-a
 This typology is difficult to handle because there is a large variation of designs of such guns.
 
 3 examples of other shoulder:
-<img src="https://user-images.githubusercontent.com/24997639/182349419-ea6d97ba-9714-4cdb-aea9-a23afea3fbd8.png" width="400px" />
+<p><img src="https://user-images.githubusercontent.com/24997639/182349419-ea6d97ba-9714-4cdb-aea9-a23afea3fbd8.png" width="400px" /></p>
 <p>
     <em>A typical hunting sem-auto carbine. Credits chassepassion.net</em>
 </p>
