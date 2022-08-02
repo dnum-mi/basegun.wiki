@@ -26,7 +26,7 @@ Handgun with a cylinder.
     <em>Example of cartridge revolver. Credits NRA Museum.</em>
 </p>
 <p>
-    <img src="https://user-images.githubusercontent.com/24997639/182387056-b24f8df2-728f-447f-bf3c-fdbe42c70f98.jpg" width="400px">
+    <img src="https://user-images.githubusercontent.com/24997639/182393894-8df9080f-6e18-44be-b737-7f28a4c74a75.jpg" width="400px">
 </p>
 <p>
     <em>Example of black powder revolver. The chimneys are the holes on the back of the cylinder. Credits NRA Museum.</em>
