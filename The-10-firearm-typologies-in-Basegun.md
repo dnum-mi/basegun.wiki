@@ -25,7 +25,7 @@ Handgun with a cylinder.
     <em>Example of cartridge revolver. Credits NRA Museum.</em>
 </p>
 
-> _[ SPECIAL CASES ]_ We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
+> _[SPECIAL CASES]_ We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
 
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182393894-8df9080f-6e18-44be-b737-7f28a4c74a75.jpg" width="400px">
@@ -40,7 +40,7 @@ Handgun with a classic modern pistol look with stock loading (glock, sig sauer).
 # Percussion / flintlock pistol ("pistolet a percussion silex")
 Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning wheel.
 
-[ SPECIAL CASES ] For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
+> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" alt="Example for percussion firearm with hammer from under" width="400px">
 </p>
@@ -67,7 +67,7 @@ It is preferrable to have the right profile of the firearm to distinguish this c
 </p>
 
 
-[ SPECIAL CASES ] The bolt-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
+> _[SPECIAL CASES]_ The bolt-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
 <p>
 <img src="https://user-images.githubusercontent.com/24997639/182388677-8f1a5fb0-93d0-42e3-bcb8-e5bd7902ceff.png" width="400px" /></p>
 <p>
@@ -91,7 +91,7 @@ Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not
     <em>Example of classical single-shot carbine. Credits French Museam of Army</em>
 </p>
 
-[ SPECIAL CASES ] This category should also include in the future centerfire exterior hammer weapons. Since the design of the hammer is similar to the flintlock/percussion categories we currently exclude them but this problem will be dealt with in the future [TODO]. Example below
+> _[SPECIAL CASES]_ This category should also include in the future centerfire exterior hammer weapons. Since the design of the hammer is similar to the flintlock/percussion categories we currently exclude them but this problem will be dealt with in the future [TODO]. Example below
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156382998-c28e75c0-d634-4d11-95d9-bad04434a97c.jpg" alt="Example of external hammer central percussion long gun" width="400px">
 </p>
@@ -115,7 +115,7 @@ Sometimes the pump system is not very visible which makes it harder to distingui
     <em>Exemple of bolt-action long gun where is pump is hardly visible. Credits NaturaBuy</em>
 </p>
 
-[ SPECIAL CASES ] The pump-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
+> _[SPECIAL CASES]_ The pump-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
 <p>
 <img src="https://user-images.githubusercontent.com/24997639/182346960-6400c670-43dc-4fed-b578-06e4f50066dc.png" width="400px" /></p>
 <p>
@@ -154,7 +154,7 @@ Any handgun that does not fit into the revolver, modern semi-auto pistol, or per
 # Other shoulder ("autre epaule")
 Any long gun that does not fit into the other long gun typologies, mostly semi-auto or auto rifles. Some examples: machine guns, semi-automatic rifles, ...
 This typology is difficult to handle because there is a large variation of designs of such guns.
-[ SPECIAL CASES ] Folding stock guns fall into this category, although when the stock is folded they could look like "other handguns". [TODO]
+> _[SPECIAL CASES]_ Folding stock guns fall into this category, although when the stock is folded they could look like "other handguns". [TODO]
 
 3 examples of other shoulder:
 <p><img src="https://user-images.githubusercontent.com/24997639/182349419-ea6d97ba-9714-4cdb-aea9-a23afea3fbd8.png" width="400px" /></p>
