@@ -7,18 +7,19 @@ These 10 typologies have **no legal reality. They do not come from conventions i
 
 They are based above all on visual elements on the external appearance of the weapon which allow a non-expert person to distinguish them. These 10 typologies should also make it possible to narrow down the possibilities to ultimately know the legal category of the weapon, and if possible to know how to secure it.
 
-[ NOT HANDLED ]
+**NOT HANDLED**
 - dummy weapons (airsoft)
 - air weapons (ex: Daisy models)
 - neutralized weapons (former weapons which have been deactivated)
-The reason these cases are not handled by the classification algorithm is because they visually look too similar to real weapons. Therefore, Basegun projet will rely on other cues to distinguish them in the furure.
+The reason these cases are not handled by the classification algorithm is because they visually look too similar to real weapons. Therefore, Basegun projet will rely on other cues to distinguish them in the future.
 
 This document presents the 10 typologies in reverse alphabetical order to present the simplest typologies first.
 
 # Revolver
 Handgun with a cylinder.
 
-[ SPECIAL CASES ] We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
+> _SPECIAL CASES_
+> We do not distinguish the cartridge revolvers from black powder revolvers because the identification of the chimneys for the black powder seemed too complex for a general classification algorithm. This case will be dealt with in the future.
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182386517-ee2b55e9-93e8-451f-b355-2198aa389044.jpg" width="400px">
 </p>
@@ -31,6 +32,7 @@ Handgun with a cylinder.
 <p>
     <em>Example of black powder revolver. The chimneys are the holes on the back of the cylinder. Credits NRA Museum.</em>
 </p>
+
 # Modern semi-automatic pistol ("pistolet semi-auto moderne")
 Handgun with a classic modern pistol look with stock loading (glock, sig sauer). Modern pistols that do not have this type of profile, for example stockless Skorpions, are in the "other pistol" typology.
 
