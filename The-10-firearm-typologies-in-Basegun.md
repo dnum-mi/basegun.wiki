@@ -16,7 +16,8 @@ Handgun with a classic modern pistol look with stock loading (glock, sig sauer).
 
 # Percussion / flintlock pistol ("pistolet a percussion silex")
 Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning wheel.
-For percussion or pin firearms we prefer examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
+
+[ SPECIAL CASES ] For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below, for example this:
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" alt="Example for percussion firearm with hammer from under" width="400px">
 </p>
@@ -44,7 +45,7 @@ Long gun (rifle or carbine) that can only fire one shot per barrel, AND does not
     <em>Example of classical single-shot carbine. Credits French Museam of Army</em>
 </p>
 
-This category should also include in the future centerfire exterior hammer weapons. Since the design of the hammer is similar to the flintlock/percussion categories we currently exclude them but this problem will be dealt with in the future. Example below
+[ SPECIAL CASES ] This category should also include in the future centerfire exterior hammer weapons. Since the design of the hammer is similar to the flintlock/percussion categories we currently exclude them but this problem will be dealt with in the future. Example below
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156382998-c28e75c0-d634-4d11-95d9-bad04434a97c.jpg" alt="Example of external hammer central percussion long gun" width="400px">
 </p>
@@ -55,7 +56,8 @@ This category should also include in the future centerfire exterior hammer weapo
 # Pump-action ("epaule a pompe")
 Long gun (rifle or carbine) displaying a pump mechanism.
 We currently only handle pump-action long guns which have a design similar to hunting rifles.
-The pump-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
+
+[ SPECIAL CASES ] The pump-action rifles with military outlook are currently ignored due to their similarity with semi-auto military long guns.
 <p>
 <img src="https://user-images.githubusercontent.com/24997639/182346960-6400c670-43dc-4fed-b578-06e4f50066dc.png" width="400px" /></p>
 <p>
