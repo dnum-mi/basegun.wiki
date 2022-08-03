@@ -45,7 +45,7 @@ Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning whe
 <br/><em>A spinning wheel pistol. Credits French Army Museum</em>
 </p>
 
-> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. The following types of percussion handguns are put in "other pistol": pistols with Cessier system, pepper-box revolvers.
+> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. The following types of percussion handguns are put in "other pistol": pistols with Cessier system, pepper-box revolvers, Flaubert parlor pistols.
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" width="400px">
 <br/><em>A pepper-box revolver. Credits NaturaBuy</em>
