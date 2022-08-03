@@ -48,14 +48,8 @@ Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning whe
 > _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. The following types of percussion handguns are put in "other pistol": pistols with Cessier system, pepper-box revolvers.
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" width="400px">
-<br/><em>A percussion pistol with hammer from under. Credits NaturaBuy</em>
+<br/><em>A pepper-box revolver. Credits NaturaBuy</em>
 </p>
-
-<p>
-    <img src="https://user-images.githubusercontent.com/24997639/182416342-ca5878c2-c0c1-4941-a832-5e9f42f2e016.jpg" width="400px">
-<br/><em>A percussion pistol with hammer from under. Credits French Army Museum</em>
-</p>
-
 
 
 # Bolt-action ("epaule a verrou")
@@ -147,7 +141,12 @@ It is preferrable to have the right profile of the firearm to distinguish this c
 Long gun (rifle or carbine) displaying a trigger lever mechanism. Single-shot rifles with lever action are also included in this typology.
 
 # Other pistol ("autre pistolet")
-Any handgun that does not fit into the revolver, modern semi-auto pistol, or percussion/flint pistol categories. Some examples: Thompson contender, derringer, rocket launcher, "pistolets de salon". This typology is difficult to handle because there is a large variation of designs of such guns.
+Any handgun that does not fit into the revolver, modern semi-auto pistol, or percussion/flint pistol categories. Some examples: Thompson contender, derringer, rocket launcher, parlor pistols. This typology is difficult to handle because there is a large variation of designs of such guns.
+
+<p>
+    <img src="https://user-images.githubusercontent.com/24997639/182416342-ca5878c2-c0c1-4941-a832-5e9f42f2e016.jpg" width="400px">
+<br/><em>Flaubert parlor pistol "pistolet de salon". Credits French Army Museum</em>
+</p>
 
 
 # Other shoulder ("autre epaule")
