@@ -38,7 +38,7 @@ Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning whe
 
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182416954-131b911f-b3cc-414a-9de6-91bd46f7b4de.jpg" width="400px">
-<br/><em>A flint pistol. Credits French Army Museum</em>
+<br/><em>A flint pistol. Credits NaturaBuy</em>
 </p>
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/182416250-2e6727e2-12a7-4e6e-839b-f5a7a1bc9533.jpg" width="400px">
