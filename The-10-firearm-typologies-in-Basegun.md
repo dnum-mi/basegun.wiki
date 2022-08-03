@@ -45,7 +45,7 @@ Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning whe
 <br/><em>A spinning wheel pistol. Credits French Army Museum</em>
 </p>
 
-> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. On the other hand, we prefer to exclude from the dataset the examples where we hit from below or where the percussion mechanism is not well visible.
+> _[SPECIAL CASES]_ For percussion or pin firearms we only use examples where there is a hammer on the side of the weapon and which strikes from above. Indeed these hammers have a style quite similar to that of the flints which remains understandable for the ML model. The following types of percussion handguns are put in "other pistol": pistols with Cessier system, poivrieres.
 <p>
     <img src="https://user-images.githubusercontent.com/24997639/156383930-f8c8d667-d829-4111-89e4-b612e2b3a639.jpg" width="400px">
 <br/><em>A percussion pistol with hammer from under. Credits NaturaBuy</em>
@@ -147,7 +147,7 @@ It is preferrable to have the right profile of the firearm to distinguish this c
 Long gun (rifle or carbine) displaying a trigger lever mechanism. Single-shot rifles with lever action are also included in this typology.
 
 # Other pistol ("autre pistolet")
-Any handgun that does not fit into the revolver, modern semi-auto pistol, or percussion/flint pistol categories. Some examples: Thompson contender, derringer, rocket launcher. This typology is difficult to handle because there is a large variation of designs of such guns.
+Any handgun that does not fit into the revolver, modern semi-auto pistol, or percussion/flint pistol categories. Some examples: Thompson contender, derringer, rocket launcher, "pistolets de salon". This typology is difficult to handle because there is a large variation of designs of such guns.
 
 
 # Other shoulder ("autre epaule")
