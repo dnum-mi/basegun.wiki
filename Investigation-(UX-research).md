@@ -13,7 +13,6 @@ The 2 EIG did not start coding the product immediately. They spent 3 monts makin
 * firearms analysis labs of law enforcement forces
 * high-level officials in law enforcement forces
 * firearms experts from the Ministry of Interior
-* gun sellers
 * customs officers
 * fingerprint collection expert from police
 * people who might have large collections of photos of firearms. See [[Dataset]] for more info.
@@ -22,5 +21,39 @@ First of all, they tried to identify who were the main targets of Basegun produc
 
 ## Targeting Basegun users
 
+Basegun addresses to the following users:
+* non-investigating law enforcement forces [PRIMARY]
+* investigating law enforcement forces (OPJ) [PRIMARY]
+* firearm experts [SECONDARY]
+* gunsmiths [SECONDARY]
+* main public who possesses firearms [SECONDARY]
+
+The first versions of Basegun will therefore **only address law enforcement forces**. The other users will be dealt with in the future.
+
+### Non-investigating law enforcement forces
+Also called "primo-intervenants". They can be found in [all types of law enforcement forces](https://en.wikipedia.org/wiki/Law_enforcement_in_France) in France:
+* in gendarmerie, they are called "unité territoriale"
+* in police, they are called "voie publique"
+* they also exist in customs
+
+They are the people who carry out the generic law enforcement forces : do patrols, answer the phole when someone calls 17. Therefore **they usually encounter firearms at random**. They are often in stressful situations when they need to act quickly. They are less knowledgeable people in this group about firearms than in the Investigating low enforcement forces (OPJ) group. When they are on mission, they are always in discussion with an OPJ on the radio. They need informations on the firearms they find so that they can inform the OPJ who can tell them what conduct to follow.
+
+> We had very few interview of people from this group because we could not find enough volunteers. Thus, our understanding of this group might be biased.
+
+### Investigating low enforcement forces (OPJ)
+Also called "officiers de police judiciaire" (OPJ). Anyone from [all types of law enforcement forces](https://en.wikipedia.org/wiki/Law_enforcement_in_France) in France can pass a exam to become an OPJ and therefore be able to investigate.
+
+They are the people who make investigations on cases. Usually they would know beforehand that there will be firearms during their mission, except when the initial goal was not about firearms (ex: finding guns at a drug dealer's place). Therefore they are usually well-prepared and are often accompanied by firearm experts if the volume of firearms is enough to justify them coming.
 
 ## Understanding the problems
+
+The EIG gathered all the elements discussed in the interview to produce the following schemas.
+
+Here are the concepts which came up in many interviews. The size and color of the bubble is relative to the number of times this idea came up.
+![bubbles-concepts-interviews](https://user-images.githubusercontent.com/24997639/183446526-ae79f715-da1d-4c51-b626-b8b322e1281c.jpg)
+
+Here is the risk matrix of all the irritants which occur in the process of firearm discovery by law enforcement forces, ranked by their impact and frequency.
+![matrix-priorization-irritations](https://user-images.githubusercontent.com/24997639/183445043-27074fc2-ebd8-4928-bf05-e16602d29c74.jpg)
+
+
+Based on these elements, they defined some KPIs to ensure Basegun app does solve these issues. See Experimentation page for the details.
