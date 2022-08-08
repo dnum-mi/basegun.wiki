@@ -19,7 +19,7 @@ The 2 EIG did not start coding the product immediately. They spent 3 monts makin
 
 First of all, they tried to identify who were the main targets of Basegun product. Then, they tried to aggregate all the info collected in the interviews to see what were the problems to priorize solving using Basegun.
 
-## Targeting Basegun users
+# Investigation result : Basegun users
 
 Basegun addresses to the following users:
 * non-investigating law enforcement forces [PRIMARY]
@@ -30,7 +30,7 @@ Basegun addresses to the following users:
 
 The first versions of Basegun will therefore **only address law enforcement forces**. The other users will be dealt with in the future.
 
-### Non-investigating law enforcement forces
+## Non-investigating law enforcement forces
 Also called "primo-intervenants". They can be found in [all types of law enforcement forces](https://en.wikipedia.org/wiki/Law_enforcement_in_France) in France:
 * in gendarmerie, they are called "unité territoriale"
 * in police, they are called "voie publique"
@@ -42,13 +42,28 @@ They are the people who carry out the generic law enforcement forces : do patrol
 
 > We had very few interview of people from this group because we could not find enough volunteers. Thus, our understanding of this group might be biased.
 
-### Investigating low enforcement forces (OPJ)
+## Investigating low enforcement forces (OPJ)
 Also called "officiers de police judiciaire" (OPJ). Anyone from [all types of law enforcement forces](https://en.wikipedia.org/wiki/Law_enforcement_in_France) in France can pass a exam to become an OPJ and therefore be able to investigate.
 
 They are the people who make investigations on cases. Usually they would know beforehand that there will be firearms during their mission, except when the initial goal was not about firearms (ex: finding guns at a drug dealer's place). Therefore they are usually well-prepared and are sometimes accompanied by firearm experts if the number of firearms is enough to justify them coming.
 ![schema-process-opj](https://user-images.githubusercontent.com/24997639/183454189-7fb79015-a745-4ec3-8bf5-9ed242c3be7b.jpg)
 
-## Understanding the problems
+## Firearms experts
+First of all, it is important to define what is a firearm expert.
+
+## Gunsmiths
+According to SCAE (French firearm regulation officers), gunsmiths could benefit from Basegun in the particular cases when they sell guns they have little experience of.
+
+## Main public
+In France, there are [4 legal categories of weapons](https://www.service-public.fr/particuliers/vosdroits/N287).
+* A : for military, no civilian can possess
+* B : need pass permit B "tireur sportif" and renew it
+* C : need pass permit C "chasse" only once
+* D : only need to be over 18 to possess
+
+Basegun could help people who encounter a gun and wish to know the legal category to know if they can own it. For instance, it happens frequently that people find firearms of their deceased grandparents.
+
+# Investigation result : Understanding the problems
 
 The EIG gathered all the elements discussed in the interview to produce the following schemas.
 
