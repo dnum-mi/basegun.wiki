@@ -3,6 +3,7 @@ It is made of **images**, for **classification task**.
 
 # Origin of images
 Some images were obtained through partenarships with gun sellers or governmental databases.
+
 **Gun sellers:**
 * [NaturaBuy](https://www.naturabuy.fr/)
 * [Cybergun France](https://cybergun.com/) for dummy weapons
