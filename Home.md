@@ -5,7 +5,7 @@ Basegun's objective is to provide an application to the French law enforcement f
 This application is based on **image recognition**.
 
 This product has gone through the following steps:
-* Defining the scope of the product and user needs
+* [Defining the scope of the product and user needs](https://github.com/datalab-mi/Basegun/wiki/Investigation-(UX-research))
 * Building a [[Dataset]] of gun images
 * [[Train]] an AI algorithm on the Dataset
 * User validation
