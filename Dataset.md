@@ -2,8 +2,16 @@ Currently we only have **one dataset** for Basegun project.
 It is made of **images**, for **classification task**.
 
 # Origin of images
-These images come mostly from second-hand gun selling websites, but a few of them were manually collected over websites like Google Images.
-For privacy reasons we cannot disclose the details of their origin and method of collection, for more information please contact datalab@interieur.gouv.fr or ask access to [this repo](https://github.com/datalab-mi/Basegun-lab/tree/main/dataset).
+Some images were obtained through partenarships with gun sellers or governmental databases.
+**Gun sellers:**
+* [NaturaBuy](https://www.naturabuy.fr/)
+* [Cybergun France](https://cybergun.com/) for dummy weapons
+
+**Governmental databases**
+* [Army Museum](https://www.musee-armee.fr/accueil.html)
+* [Ministry of Culture](https://www.pop.culture.gouv.fr/) - Base Joconde
+
+For privacy reasons we cannot disclose more details of the origin of the images and method of collection, for more information please contact datalab@interieur.gouv.fr or ask access to [this repo](https://github.com/datalab-mi/Basegun-lab/tree/main/dataset).
 
 # Quality verification
 ## Labelling
