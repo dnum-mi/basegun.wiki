@@ -36,14 +36,17 @@ Also called "primo-intervenants". They can be found in [all types of law enforce
 * in police, they are called "voie publique"
 * they also exist in customs
 
-They are the people who carry out the generic law enforcement forces : do patrols, answer the phole when someone calls 17. Therefore **they usually encounter firearms at random**. They are often in stressful situations when they need to act quickly. They are less knowledgeable people in this group about firearms than in the Investigating low enforcement forces (OPJ) group. When they are on mission, they are always in discussion with an OPJ on the radio. They need informations on the firearms they find so that they can inform the OPJ who can tell them what conduct to follow.
+They are the people who carry out the generic law enforcement forces : do patrols, answer the phole when someone calls 17. Therefore **they usually encounter firearms at random**. They are often in stressful situations when they need to act quickly. There are less knowledgeable people in this group about firearms than in the Investigating low enforcement forces (OPJ) group. When they are on mission, they are always in discussion with an OPJ on the radio. They need informations on the firearms they find so that they can inform the OPJ who can tell them what conduct to follow.
+
+![schema-process-voie-publique](https://user-images.githubusercontent.com/24997639/183454223-b1738aeb-07db-423c-88a2-415b52013cec.jpg)
 
 > We had very few interview of people from this group because we could not find enough volunteers. Thus, our understanding of this group might be biased.
 
 ### Investigating low enforcement forces (OPJ)
 Also called "officiers de police judiciaire" (OPJ). Anyone from [all types of law enforcement forces](https://en.wikipedia.org/wiki/Law_enforcement_in_France) in France can pass a exam to become an OPJ and therefore be able to investigate.
 
-They are the people who make investigations on cases. Usually they would know beforehand that there will be firearms during their mission, except when the initial goal was not about firearms (ex: finding guns at a drug dealer's place). Therefore they are usually well-prepared and are often accompanied by firearm experts if the volume of firearms is enough to justify them coming.
+They are the people who make investigations on cases. Usually they would know beforehand that there will be firearms during their mission, except when the initial goal was not about firearms (ex: finding guns at a drug dealer's place). Therefore they are usually well-prepared and are sometimes accompanied by firearm experts if the number of firearms is enough to justify them coming.
+![schema-process-opj](https://user-images.githubusercontent.com/24997639/183454189-7fb79015-a745-4ec3-8bf5-9ed242c3be7b.jpg)
 
 ## Understanding the problems
 
