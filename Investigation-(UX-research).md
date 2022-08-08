@@ -9,9 +9,11 @@ The [Direction du Numérique](https://www.interieur.gouv.fr/ministere/secretaria
 1 web developer and 1 data scientist were hired in the DNUM with the system ["Entrepreneurs d'Intérêt Général" (EIG)](https://eig.etalab.gouv.fr/defis/basegun/), a 10-month program of French government for hiring people with high technological skills, usually from the private sector.
 The 2 EIG did not start coding the product immediately. They spent 3 monts making video calls and visiting people who needed this project or could bring help understanding its stakes :
 * policemen from various cities
-* [gendarmes] from various regions (https://en.wikipedia.org/wiki/Law_enforcement_in_France)
+* [gendarmes](https://en.wikipedia.org/wiki/Law_enforcement_in_France) from various regions
 * firearms analysis labs of law enforcement forces
 * high-level officials in law enforcement forces
+* firearms experts from the Ministry of Interior
+* gun sellers
 * customs officers
 * fingerprint collection expert from police
 * people who might have large collections of photos of firearms. See [[Dataset]] for more info.
