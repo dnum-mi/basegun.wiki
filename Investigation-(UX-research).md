@@ -38,7 +38,7 @@ Also called "primo-intervenants". They can be found in [all types of law enforce
 
 They are the people who carry out the generic law enforcement forces : do patrols, answer the phole when someone calls 17. Therefore **they usually encounter firearms at random**. They are often in stressful situations when they need to act quickly. There are less knowledgeable people in this group about firearms than in the Investigating low enforcement forces (OPJ) group. When they are on mission, they are always in discussion with an OPJ on the radio. They need informations on the firearms they find so that they can inform the OPJ who can tell them what conduct to follow.
 
-![schema-process-voie-publique](https://user-images.githubusercontent.com/24997639/183454223-b1738aeb-07db-423c-88a2-415b52013cec.jpg)
+
 
 > We had very few interview of people from this group because we could not find enough volunteers. Thus, our understanding of this group might be biased.
 
@@ -46,7 +46,7 @@ They are the people who carry out the generic law enforcement forces : do patrol
 Also called "officiers de police judiciaire" (OPJ). Anyone from [all types of law enforcement forces](https://en.wikipedia.org/wiki/Law_enforcement_in_France) in France can pass a exam to become an OPJ and therefore be able to investigate.
 
 They are the people who make investigations on cases. Usually they would know beforehand that there will be firearms during their mission, except when the initial goal was not about firearms (ex: finding guns at a drug dealer's place). Therefore they are usually well-prepared and are sometimes accompanied by firearm experts if the number of firearms is enough to justify them coming.
-![schema-process-opj](https://user-images.githubusercontent.com/24997639/183454189-7fb79015-a745-4ec3-8bf5-9ed242c3be7b.jpg)
+
 
 ## Firearms experts
 First of all, it is important to define what is a firearm expert.
@@ -63,15 +63,4 @@ In France, there are [4 legal categories of weapons](https://www.service-public.
 
 Basegun could help people who encounter a gun and wish to know the legal category to know if they can own it. For instance, it happens frequently that people find firearms of their deceased grandparents.
 
-# Investigation result : Understanding the problems
 
-The EIG gathered all the elements discussed in the interview to produce the following schemas.
-
-Here are the concepts which came up in many interviews. The size and color of the bubble is relative to the number of times this idea came up.
-![bubbles-concepts-interviews](https://user-images.githubusercontent.com/24997639/183446526-ae79f715-da1d-4c51-b626-b8b322e1281c.jpg)
-
-Here is the risk matrix of all the irritants which occur in the process of firearm discovery by law enforcement forces, ranked by their impact and frequency.
-![matrix-priorization-irritations](https://user-images.githubusercontent.com/24997639/183445043-27074fc2-ebd8-4928-bf05-e16602d29c74.jpg)
-
-
-Based on these elements, they defined some KPIs to ensure Basegun app does solve these issues. See Experimentation page for the details.
