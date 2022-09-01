@@ -7,7 +7,7 @@ The [Direction du Numérique](https://www.interieur.gouv.fr/ministere/secretaria
 
 # Project start
 1 web developer and 1 data scientist were hired in the DNUM with the system ["Entrepreneurs d'Intérêt Général" (EIG)](https://eig.etalab.gouv.fr/defis/basegun/), a 10-month program of French government for hiring people with high technological skills, usually from the private sector.
-The 2 EIG did not start coding the product immediately. They spent 3 monts making video calls and visiting people who needed this project or could bring help understanding its stakes :
+The 2 EIG did not start coding the product immediately. They spent 3 months making video calls and visiting people who needed this project or could bring help understanding its stakes :
 * policemen from various cities
 * [gendarmes](https://en.wikipedia.org/wiki/Law_enforcement_in_France) from various regions
 * firearms analysis labs of law enforcement forces
@@ -36,7 +36,7 @@ Also called "primo-intervenants". They can be found in [all types of law enforce
 * in police, they are called "voie publique"
 * they also exist in customs
 
-They are the people who carry out the generic law enforcement forces : do patrols, answer the phole when someone calls 17. Therefore **they usually encounter firearms at random**. They are often in stressful situations when they need to act quickly. There are less knowledgeable people in this group about firearms than in the Investigating low enforcement forces (OPJ) group. When they are on mission, they are always in discussion with an OPJ on the radio. They need informations on the firearms they find so that they can inform the OPJ who can tell them what conduct to follow.
+They are the people who carry out the generic law enforcement forces : do patrols, answer the phole when someone calls 17. Therefore **they usually encounter firearms at random**. They are often in stressful situations when they need to act quickly. When they are on mission, they are always in discussion with an OPJ on the radio. They need informations on the firearms they find so that they can inform the OPJ who can tell them what conduct to follow.
 
 
 
