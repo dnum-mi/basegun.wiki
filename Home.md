@@ -6,6 +6,5 @@ This application is based on **image recognition**.
 
 This product has gone through the following steps:
 * Defining the scope of the product and user needs with an [investigation](https://github.com/datalab-mi/Basegun/wiki/Investigation-(UX-research))
-* Building a [[Dataset]] of gun images
-* [[Train]] an AI algorithm on the Dataset
+* Define a strategy
 * User validation
