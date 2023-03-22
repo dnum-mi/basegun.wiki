@@ -15,7 +15,7 @@ The 2 EIG did not start coding the product immediately. They spent 3 months maki
 * firearms experts from the Ministry of Interior
 * customs officers
 * fingerprint collection expert from police
-* people who might have large collections of photos of firearms. See [[Dataset]] for more info.
+* people who might have large collections of photos of firearms which we could use for [training an AI algorithm](https://github.com/datalab-mi/Basegun-ml/wiki/).
 
 First of all, they tried to identify who were the main targets of Basegun product. Then, they tried to aggregate all the info collected in the interviews to see what were the problems to priorize solving using Basegun.
 
