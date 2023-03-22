@@ -15,10 +15,9 @@ Some images were obtained through partenarships with gun sellers or governmental
 For privacy reasons we cannot disclose more details of the origin of the images and method of collection, for more information please contact datalab@interieur.gouv.fr or ask access to [this repo](https://github.com/datalab-mi/Basegun-lab/tree/main/dataset).
 
 # Quality verification
-## Labelling
-Most images have gone through the labellisation interface of Dataiku. Labellers were members of the Ministry of the Interior with varied knowledge levels in firearms identification. Therefore the labelling task could not require too much expert knowledge.
-Since gun websites already categorize their images, when scraping images we automatically reassigned them to the most appropriate folder among the classes we arbitrarily decided to use.  
-For each of these classes, we decided to ask labellers to put in one of 2 categories : "valid image" or "invalid image". A valid image must contain the entire firearm in the image frame, the firearm should be complete (no missing parts), finally there should be only one firearm per image. Any other image is invalid.  
+## Labeling
+Most images have gone through the labellisation interface of Dataiku. Labelers were members of the Ministry of the Interior with varied knowledge levels in firearms identification. Therefore the labeling task could not require too much expert knowledge.
+For each of these classes, we decided to ask labelers to put in one of 2 categories : "valid image" or "invalid image". A valid image must contain the entire firearm in the image frame, the firearm should be complete (no missing parts), finally there should be only one firearm per image. Any other image is invalid.  
 For images where we had doubts on their classification, we asked firearm expects from [SCAE (French regulation of firearms)](https://www.interieur.gouv.fr/Le-ministere/Secretariat-general/Service-central-des-armes-et-explosifs/Presentation-du-SCAE) to help us categorize them.
 
 ## Automatic reassignment
