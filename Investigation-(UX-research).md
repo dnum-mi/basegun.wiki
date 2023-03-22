@@ -55,7 +55,7 @@ First of all, it is important to define what is a firearm expert.
 According to SCAE (French firearm regulation officers), gunsmiths could benefit from Basegun in the particular cases when they sell guns they have little experience of.
 
 ## Main public
-In France, there are [4 legal categories of weapons](https://www.service-public.fr/particuliers/vosdroits/N287).
+In France, there are [4 legal categories of firearms](https://www.service-public.fr/particuliers/vosdroits/N287).
 * A : for military, no civilian can possess
 * B : need pass permit B "tireur sportif" and renew it
 * C : need pass permit C "chasse" only once
