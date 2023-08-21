@@ -3,6 +3,10 @@ Everything related to the deployment and production environment of the app is de
 ## Schema of architecture
 ![Basegun-infra](https://github.com/datalab-mi/Basegun/assets/24997639/49dcee11-bc2d-49a3-a1ac-891172a57b9a)
 
+## Usage of CI/CD
+![Basegun-preprod-ci](https://github.com/datalab-mi/Basegun/assets/24997639/41ab87f5-64a1-474c-b6e6-74fc58be9cfa)
+
+
 
 ## Legacy
 Previous architecture based on Terraform
