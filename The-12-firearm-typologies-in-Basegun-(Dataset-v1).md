@@ -67,28 +67,32 @@ All semi-auto or auto rifles which are military style (as opposed to hunting sty
 - GARAND
 - M1 A
 - SVT 38 et 40
-- G 41, G43 (GEWEHR 41, 43)
-- M 21, SKS
-- M 14, M 305
-- AG M42 (AUTOMAT GEVÄR)
-- SSG 97 (TYPE SVD / FPK)
-- VZ 52
-SAFN 1949
-SPC-A4
-AG 42
-AG 42
-MLE 1944, 1949, 56
-1908, M 1908
-NDM 85
-LC CARBINE
-MINI 14 RANCH RIFLE
-MOUSQUETON A.M.D A.P. (MINI 14)
-MASTER 322
-M25
-FERRET
-M 88
-PETRA
-HAKIM
+- G 41/ G43 (GEWEHR 41,43)
+- SKS/ M 21
+- M 14/ M 305
+Other models listed by our experts in firearms but much less common:
+M 88,
+AG M42 (AUTOMAT GEVÄR),
+SSG 97 (TYPE SVD / FPK),
+VZ 52,
+SAFN 1949,
+SPC-A4,
+AG 42,
+MLE 1944/1949/56,
+M 1908,
+NDM 85, 
+LC CARBINE, 
+MINI 14 RANCH RIFLE, 
+MOUSQUETON A.M.D A.P. (MINI 14), 
+MASTER 322, 
+M25,
+FERRET,
+PETRA, 
+HAKIM)
+
+
+<p><img src="https://github.com/datalab-mi/Basegun/assets/24997639/14913dbe-b215-4dbf-b081-a2f13232726e" width="400px" />
+<br/><em>A typical WWII carbine. Credits Basegun team.</em></p>
 
 # Semi-auto hunting-style long guns ("epaule semi-auto style chasse")
 All semi-auto or auto rifles which are military style (as opposed to hunting style)
