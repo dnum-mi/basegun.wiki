@@ -63,9 +63,32 @@ Handgun displaying a flint hammer, percussion hammer, pin hammer or spinning whe
 
 # Semi-auto mid-XXth Century military-style ("epaule semi-auto style militaire milieu 20e")
 All semi-auto or auto rifles which are military style (as opposed to hunting style) abd belong to one of the models which are similar to what was used during WWI or WWII:
-- Garand
 - USM1
-- ...
+- GARAND
+- M1 A
+- SVT 38 et 40
+- G 41, G43 (GEWEHR 41, 43)
+- M 21, SKS
+- M 14, M 305
+- AG M42 (AUTOMAT GEVÄR)
+- SSG 97 (TYPE SVD / FPK)
+- VZ 52
+SAFN 1949
+SPC-A4
+AG 42
+AG 42
+MLE 1944, 1949, 56
+1908, M 1908
+NDM 85
+LC CARBINE
+MINI 14 RANCH RIFLE
+MOUSQUETON A.M.D A.P. (MINI 14)
+MASTER 322
+M25
+FERRET
+M 88
+PETRA
+HAKIM
 
 # Semi-auto hunting-style long guns ("epaule semi-auto style chasse")
 All semi-auto or auto rifles which are military style (as opposed to hunting style)
